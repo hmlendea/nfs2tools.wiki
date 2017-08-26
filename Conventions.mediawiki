@@ -35,13 +35,15 @@
 
 {| class="wikitable"
 |-
-! Nr. !! Code !! Car
+! Nr. !! Code !! Track
 |-
-| 0 || OVAL || Pioneer Testing Facility
+| 0 || OVAL || Proving Grounds
 |-
 | 2 || OZ || Outback
 |-
 | 3 || PAC || Pacific Spirit
+|-
+| 4 || PAC || Last Resort
 |-
 | 5 || NORT || North Country
 |-
