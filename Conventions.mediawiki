@@ -10,13 +10,13 @@
 |-
 | 1 || Ferrari F50
 |-
-| 2 || (?) Ferrari 355 F1
+| 2 || Ferrari 355 F1
 |-
 | 3 || Ford GT90
 |-
 | 4 || Ford Indigo
 |-
-| 5 || (?)Ford Mach III
+| 5 || Ford Mustang Mach III
 |-
 | 6 || Jaguar XJ220
 |-
@@ -26,9 +26,15 @@
 |-
 | 9 || Nazca C2
 |-
-| 10 || (?) Italdesign Cala
+| 10 || Italdesign Calà
 |-
 | 11 || Isdera 112i
+|-
+| 12 || Bomber BFS
+|-
+| 13 || Tombstone
+|-
+| 14 || FZR 2000
 |}
 
 ==Tracks==
