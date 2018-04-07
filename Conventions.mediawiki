@@ -4,37 +4,37 @@
 
 {| class="wikitable"
 |-
-! Nr. !! Car
+! Nr. !! Code !! Car
 |-
-| 0 || McLaren F1
+| 0 || MCF1 || McLaren F1
 |-
-| 1 || Ferrari F50
+| 1 || FF50 || Ferrari F50
 |-
-| 2 || Ferrari 355 F1
+| 2 || F355 || Ferrari 355 F1
 |-
-| 3 || Ford GT90
+| 3 || GT90 || Ford GT90
 |-
-| 4 || Ford Indigo
+| 4 || IDGO || Ford Indigo
 |-
-| 5 || Ford Mustang Mach III
+| 5 || MACH || Ford Mustang Mach III
 |-
-| 6 || Jaguar XJ220
+| 6 || JAGR || Jaguar XJ220
 |-
-| 7 || Lotus GT1
+| 7 || LGT1 || Lotus GT1
 |-
-| 8 || Lotus Esprit V8
+| 8 || ESPR || Lotus Esprit V8
 |-
-| 9 || Nazca C2
+| 9 || NAZC || Nazca C2
 |-
-| 10 || Italdesign Calà
+| 10 || CALA || Italdesign Calà
 |-
-| 11 || Isdera 112i
+| 11 || ISDE || Isdera 112i
 |-
-| 12 || Bomber BFS
+| 12 || || Bomber BFS
 |-
-| 13 || Tombstone
+| 13 || DAYT || Tombstone
 |-
-| 14 || FZR 2000
+| 14 || FZR || FZR 2000
 |}
 
 ==Tracks==
