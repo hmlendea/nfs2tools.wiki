@@ -13,17 +13,17 @@ The length of each STF file is 620 bytes, and holds exactly 31 entries of 20 byt
 
 {| class="wikitable"
 |-
-! Offset !! Length !! Interpretation !! Data
+! Offset !! Length !! Data Type !! Endianness !! Data
 |-
-| 0x00 || 9 || String || Player name
+| 0x00 || 9 || String || - || Player name
 |-
-| 0x09 || 2 || Number || Car used
+| 0x09 || 2 || Number || Little || Car used
 |-
-| 0x0B || 4 || Number || Time (64ths of a second)
+| 0x0B || 4 || Number || Big || Time (64ths of a second)
 |-
-| 0x0F || 2 || Number || Race type
+| 0x0F || 2 || Number || Little || Race type
 |-
-| 0X11 || 3 || Number || Unknown. Seems to always be equal to zero.
+| 0X11 || 3 || Number || Little || Unknown. Seems to always be equal to zero.
 |}
 
 =SSF=
