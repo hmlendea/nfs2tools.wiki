@@ -27,9 +27,9 @@ The length of each STF file is 620 bytes, and holds exactly 31 entries of 20 byt
 |}
 
 Remarks:
-- The first byte of the car identifier in the first entry is 0x98 in the original game files
-- Player names can have a maximum of 8 characters
-- Player names shorter than 8 characters will be padded with tabs (0x09) on the right.
+* The left byte of the car identifier in the first entry is 0x98 in the original game files
+* Player names can have a maximum of 8 characters
+* Player names shorter than 8 characters will be padded with tabs (0x09) on the right.
 
 =SSF=
 
