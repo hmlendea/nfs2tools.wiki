@@ -2,12 +2,12 @@ The '''''Stats File''''' is a file format used in Need for Speed II that contain
 
 =Structure=
 
-The length of each STF file is 527 bytes, and holds exactly 31 entries of 17 bytes each.
+The length of each STF file is 620 bytes, and holds exactly 31 entries of 20 bytes each.
 
 * The first entry corresponds to the best lap time
 * The next 10 entries correspond to 2-lap races, sorted by time (ascending)
-* The following 10 entries correspond to 4-lap races
-* The last 10 entries correspond to 8-lap races
+* The next 10 entries correspond to 4-lap races
+* The next 10 entries correspond to 8-lap races
 
 ==Entry format==
 
@@ -22,6 +22,8 @@ The length of each STF file is 527 bytes, and holds exactly 31 entries of 17 byt
 | 0x0B || 4 || Number || Time (64ths of a second)
 |-
 | 0x0F || 2 || Number || Race type
+|-
+| 0X11 || 3 || Number || Unknown. Seems to always be equal to zero.
 |}
 
 =SSF=
